@@ -420,7 +420,7 @@ export default function MOCBrandGuidelines() {
       <header className="border-b-2 border-black">
         <div className="px-6 md:px-12 py-12 md:py-20">
           <p className="font-bold text-[10px] md:text-xs tracking-widest mb-8">
-            DOC NO. MOC-BSM-001 // REV 1.1 // ISSUED 2026
+            DOC NO. MOC-BSM-001 // REV 1.2 // ISSUED 2026
           </p>
           <h1 className="font-black text-6xl md:text-9xl tracking-tighter leading-none">
             MOC Products
@@ -521,8 +521,8 @@ export default function MOCBrandGuidelines() {
           />
           <MinSizeCard
             label="BOX LOGO"
-            size="32PX // 0.75IN"
-            note="Minimum width for digital and print reproduction. The box lockup carries more detail than the linear mark and needs more room to stay legible."
+            size="24PX // 0.5IN"
+            note="Minimum width for digital and print reproduction. Proven at 0.5 in on MOC data sheets, ad sheets and service bulletins (amended in Rev 1.2, 2026-12-14)."
           />
         </div>
       </section>
