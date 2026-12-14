@@ -68,7 +68,8 @@ import React from "react";
      makes the work (Rev 1.3, Andy, 2026-12-14): Proxima Nova for
      designer-made creative; Montserrat (Regular, Bold, Black) for
      employee-made and Claude-made documents and web pages where
-     Proxima Nova isn't licensed, fully on brand. The Helvetica Neue /
+     Proxima Nova isn't licensed, fully on brand; outside partners and
+     vendors without a Proxima Nova license also use Montserrat. The Helvetica Neue /
      Arial fallback is for a licensed machine missing the font.
 
    SYSTEM CONSTRAINTS (do not violate when editing):
@@ -554,9 +555,10 @@ export default function MOCBrandGuidelines() {
             Proxima Nova remains the primary brand font for designer-made creative: ads, labels,
             packaging, and booth and event graphics. Montserrat (Regular, Bold, Black) is the
             approved font for employee-made and Claude-made documents and web pages where Proxima
-            Nova isn&apos;t licensed, and those are fully on brand. No typeface outside this system
-            (Proxima Nova, its Helvetica Neue and Arial fallbacks, or Montserrat) is approved
-            without design team sign-off.
+            Nova isn&apos;t licensed, and those are fully on brand. Outside partners and vendors
+            producing MOC materials without a Proxima Nova license also use Montserrat. No typeface
+            outside this system (Proxima Nova, its Helvetica Neue and Arial fallbacks, or
+            Montserrat) is approved without design team sign-off.
           </p>
         </div>
 

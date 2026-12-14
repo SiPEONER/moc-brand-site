@@ -51,6 +51,8 @@ doesn't need to change.
   packaging, and booth and event graphics.
 - **Montserrat** (Regular, Bold, Black) is the approved font for employee-made and Claude-made
   documents and web pages where Proxima Nova isn't licensed, and those are fully on brand.
+  Outside partners and vendors producing MOC materials without a Proxima Nova license also use
+  Montserrat.
   It's linked to Google Fonts on `/downloads` rather than hosted here, since it's free at the
   source.
 

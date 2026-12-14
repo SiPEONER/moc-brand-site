@@ -149,7 +149,9 @@ export default function Downloads() {
             <p className="font-normal text-sm tracking-wide max-w-sm mb-4">
               Free, open license. Montserrat (Regular, Bold, Black) is the approved font for
               employee-made and Claude-made documents and web pages where Proxima Nova isn&apos;t
-              licensed, and those are fully on brand. Linked at the source rather than hosted here.
+              licensed, and those are fully on brand. Outside partners and vendors producing MOC
+              materials without a Proxima Nova license also use Montserrat. Linked at the source
+              rather than hosted here.
             </p>
             <a
               href="https://fonts.google.com/specimen/Montserrat"
