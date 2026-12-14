@@ -134,20 +134,22 @@ export default function Downloads() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 divide-x-0 md:divide-x divide-y md:divide-y-0 divide-black">
           <div className="p-8 md:p-12">
-            <p className="font-bold text-[10px] tracking-widest mb-3">PRIMARY // INTERNAL USE ONLY</p>
+            <p className="font-bold text-[10px] tracking-widest mb-3">PRIMARY // DESIGNER-MADE CREATIVE</p>
             <p className="font-black text-2xl tracking-tighter mb-3">Proxima Nova</p>
             <p className="font-normal text-sm tracking-wide max-w-sm">
-              Licensed to MOC creatives only. Not distributed here // use the copy already
-              installed on your licensed machine. See Section 03 of the Brand Guidelines for
+              The primary brand font for designer-made creative: ads, labels, packaging, and
+              booth and event graphics. Licensed to MOC creatives only. Not distributed here //
+              use the copy already installed on your licensed machine. See Section 03 of the Brand Guidelines for
               weight and usage rules.
             </p>
           </div>
           <div className="p-8 md:p-12">
-            <p className="font-bold text-[10px] tracking-widest mb-3">EXTERNAL // NON-LICENSED USE</p>
+            <p className="font-bold text-[10px] tracking-widest mb-3">DOCUMENTS &amp; WEB // EMPLOYEE AND CLAUDE-MADE</p>
             <p className="font-black text-2xl tracking-tighter mb-3">Montserrat</p>
             <p className="font-normal text-sm tracking-wide max-w-sm mb-4">
-              Free, open license. The approved substitute for partners and vendors without a
-              Proxima Nova license. Linked at the source rather than hosted here.
+              Free, open license. Montserrat (Regular, Bold, Black) is the approved font for
+              employee-made and Claude-made documents and web pages where Proxima Nova isn&apos;t
+              licensed, and those are fully on brand. Linked at the source rather than hosted here.
             </p>
             <a
               href="https://fonts.google.com/specimen/Montserrat"

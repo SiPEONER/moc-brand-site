@@ -64,12 +64,12 @@ import React from "react";
      columns) so "Logo System" and "AI Content" no longer wrap
      awkwardly at tablet widths.
    - Proxima Nova is licensed to MOC creatives only, not cleared for
-     public redistribution. Section 03 now splits this out: the
-     existing Helvetica Neue / Arial fallback is for a licensed
-     machine that lacks the font installed, and a new "External //
-     Non-Licensed Use" rule names Montserrat (free, Google Fonts) as
-     the sole approved substitute for partners/vendors without a
-     license, never a free-form typeface choice.
+     public redistribution. Section 03 splits the two faces by who
+     makes the work (Rev 1.3, Andy, 2026-12-14): Proxima Nova for
+     designer-made creative; Montserrat (Regular, Bold, Black) for
+     employee-made and Claude-made documents and web pages where
+     Proxima Nova isn't licensed, fully on brand. The Helvetica Neue /
+     Arial fallback is for a licensed machine missing the font.
 
    SYSTEM CONSTRAINTS (do not violate when editing):
    - Binary color only: #000000 / #FFFFFF. No grays, gradients,
@@ -77,7 +77,7 @@ import React from "react";
    - Font stack: 'Proxima Nova', 'Helvetica Neue', Arial, sans-serif.
    - Hierarchy: font-black (900) headers / font-bold labels /
      font-normal micro-copy. tracking-tighter on major headers.
-   - Montserrat (external use, Section 03): headlines -0.01em, caps
+   - Montserrat (Section 03): headlines -0.01em, caps
      labels 0.10em, body 0. Set 2026-10-24.
    - Structure runs on solid black borders: 2px for major section
      divisions, 1px hairlines for internal grid lines.
@@ -420,7 +420,7 @@ export default function MOCBrandGuidelines() {
       <header className="border-b-2 border-black">
         <div className="px-6 md:px-12 py-12 md:py-20">
           <p className="font-bold text-[10px] md:text-xs tracking-widest mb-8">
-            DOC NO. MOC-BSM-001 // REV 1.2 // ISSUED 2026
+            DOC NO. MOC-BSM-001 // REV 1.3 // ISSUED 2026
           </p>
           <h1 className="font-black text-6xl md:text-9xl tracking-tighter leading-none">
             MOC Products
@@ -542,21 +542,21 @@ export default function MOCBrandGuidelines() {
           <p className="font-normal text-sm tracking-wide max-w-2xl">
             Use Black, Bold, and Regular only. Do not substitute condensed, expanded, italic,
             outline, or otherwise stylized versions of Proxima Nova in brand-facing typography.
-            Proxima Nova is licensed for use by MOC creatives only // on a machine without that
-            license, fall back to Helvetica Neue, then Arial, never a substitute typeface from a
-            different family.
+            Proxima Nova is licensed for use by MOC creatives only // on a licensed machine that
+            is missing the font, fall back to Helvetica Neue, then Arial, never a substitute
+            typeface from a different family.
           </p>
         </div>
 
-        <SubLabel text="EXTERNAL // NON-LICENSED USE" />
+        <SubLabel text="PROXIMA NOVA &amp; MONTSERRAT // WHICH FONT FOR WHAT" />
         <div className="px-6 md:px-12 py-8 md:py-10">
           <p className="font-normal text-sm tracking-wide max-w-2xl">
-            For partners, vendors, or any external party without a Proxima Nova license, the
-            approved substitute is Montserrat (Google Fonts, free and open license, Black through
-            Regular weights available). Use Montserrat only where Proxima Nova genuinely cannot be
-            licensed or embedded + it is never a stylistic option for MOC's own internal or
-            creative-team work, and no typeface outside this system (Proxima Nova, its system
-            fallbacks, or Montserrat for external use) is approved without design team sign-off.
+            Proxima Nova remains the primary brand font for designer-made creative: ads, labels,
+            packaging, and booth and event graphics. Montserrat (Regular, Bold, Black) is the
+            approved font for employee-made and Claude-made documents and web pages where Proxima
+            Nova isn&apos;t licensed, and those are fully on brand. No typeface outside this system
+            (Proxima Nova, its Helvetica Neue and Arial fallbacks, or Montserrat) is approved
+            without design team sign-off.
           </p>
         </div>
 

@@ -47,7 +47,10 @@ doesn't need to change.
 
 - **Proxima Nova** is licensed to MOC creatives only and is intentionally **not** included in this
   repo or served from `/downloads`; see Section 03 of the guide.
-- **Montserrat** is the approved substitute for partners/vendors without a Proxima Nova license.
+- **Proxima Nova** remains the primary brand font for designer-made creative: ads, labels,
+  packaging, and booth and event graphics.
+- **Montserrat** (Regular, Bold, Black) is the approved font for employee-made and Claude-made
+  documents and web pages where Proxima Nova isn't licensed, and those are fully on brand.
   It's linked to Google Fonts on `/downloads` rather than hosted here, since it's free at the
   source.
 
